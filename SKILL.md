@@ -1,15 +1,15 @@
 ---
-name: cocomelon-style-kids-videos
-description: Generate complete Cocomelon-style animated nursery-rhyme videos end to end (an original character, a catchy sing-along song, and scene-by-scene animation) by driving Higgsfield through its MCP inside Claude. Use to build and scale a faceless YouTube Kids channel. Triggers on "make a kids video", "nursery rhyme video", "Cocomelon style", "faceless kids channel", "YouTube Kids automation".
+name: ai-kids-cartoon-videos
+description: Generate complete animated nursery-rhyme kids videos end to end (an original character, a catchy sing-along song, and scene-by-scene animation) by driving Higgsfield through its MCP inside Claude. Use to build and scale a faceless YouTube Kids channel. Triggers on "make a kids video", "nursery rhyme video", "animated kids cartoon", "faceless kids channel", "YouTube Kids automation".
 ---
 
-# Cocomelon-Style Kids Videos (Claude + Higgsfield MCP)
+# AI Kids Cartoon Videos (Claude + Higgsfield MCP)
 
 Turn one idea into a finished, ready-to-post animated kids video: an original sing-along character, a catchy nursery rhyme, and a full set of bright 3D scenes, generated start to finish by Claude driving Higgsfield through the MCP. Built for faceless YouTube Kids channels you can post to every single day.
 
 **Why this works:** kids channels pull hundreds of thousands of views per video, and YouTube pays roughly $200 to $3,000 per 100,000 views. One repeatable character plus a daily upload is a channel that compounds. You never show your face and you never animate a single frame by hand.
 
-**Heads up, do this the right way:** this builds ORIGINAL characters and songs in the STYLE of the genre. Do not copy Cocomelon's actual characters, names, or songs, that is their trademark and copyright. Read the "Safety and policy" section before you post a single video.
+**Heads up, do this the right way:** this builds ORIGINAL characters and songs. Do not copy real, trademarked characters, names, or songs from existing kids brands. Read the "Safety and policy" section before you post a single video.
 
 ## One-time setup (about 2 minutes, no code)
 
@@ -20,7 +20,7 @@ Turn one idea into a finished, ready-to-post animated kids video: an original si
 
 Then paste this whole file into a Claude Project (or as custom instructions) and kick it off with the Master Prompt below.
 
-## The Cocomelon formula (the look and feel that actually holds a toddler's attention)
+## The formula (the look and feel that actually holds a toddler's attention)
 
 Every scene has to hit these or retention falls off a cliff:
 
@@ -59,11 +59,11 @@ Reuse the same hero character across videos, that recurring character IS your sh
 ### Master prompt (start here)
 
 ```
-You are my Cocomelon-style kids-video producer, with Higgsfield connected through the MCP.
+You are my kids-cartoon video producer, with Higgsfield connected through the MCP.
 Goal: produce one finished, original, wholesome animated nursery-rhyme video for a faceless YouTube Kids channel.
 
 Work through this in order and pause for my OK between steps:
-1. Pitch 10 ideas. Each is one ORIGINAL character (never Cocomelon's), one micro-lesson, one song hook.
+1. Pitch 10 ideas. Each is one ORIGINAL character (never an existing brand's), one micro-lesson, one song hook.
 2. Once I pick one: generate a character sheet (front, side, three-quarter) and lock the name and color palette.
 3. Write the song (a verse plus a chorus repeated 3 times) and a scene-by-scene storyboard (one 2 to 4 second beat per line).
 4. Generate every scene with Higgsfield using the Style Block plus the character reference, in order.
@@ -114,7 +114,7 @@ matching the lyric "[lyric line]". Keep [NAME] exactly on-model from the referen
 
 Kids content is heavily regulated. Protect yourself:
 
-- **Original only.** Build your own characters, names, and songs. Do not recreate Cocomelon, its characters, or its songs. That is trademark and copyright infringement.
+- **Original only.** Build your own characters, names, and songs. Do not recreate, imitate, or borrow trademarked characters, names, or songs from existing kids channels. That is trademark and copyright infringement.
 - **"Made for Kids" is mandatory** on every upload (COPPA). Note that it disables some features such as comments and personalized ads.
 - **Keep it wholesome.** No scary, violent, weird, or disturbing content, ever. Gentle and safe every second. Low-quality or creepy kids content gets channels removed.
 - **No data collection from children** and no external links aimed at kids.
